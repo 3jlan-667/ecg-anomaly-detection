@@ -1,7 +1,7 @@
 # Latent Size and Generalization in Autoencoder-Based ECG Heartbeat Anomaly Detection
 
 Course project, ARTI 402 Deep Learning, Imam Abdulrahman Bin Faisal University.
-Team: Mohammed Sameer Alajlan, Faisal Abdullah Alshehri, Saad Abdulaziz Alshehri, Nawaf Rabee Shahbal, Abbas Abdulaziz Al Thunayan, Mohammed Nasser Al-Marhoon. Paper: [add link or PDF].
+Team: Mohammed Sameer Alajlan, Faisal Abdullah Alshehri, Saad Abdulaziz Alshehri, Nawaf Rabee Shahbal, Abbas Abdulaziz Al Thunayan, Mohammed Nasser Al-Marhoon.
 
 A one-dimensional convolutional autoencoder is trained on **normal heartbeats only**
 (MIT-BIH part of the Kaggle *ECG Heartbeat Categorization Dataset*). Reconstruction error is the anomaly score.
